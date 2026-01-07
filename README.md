@@ -735,9 +735,9 @@ This project was inspired by the need to streamline recruitment processes and pr
 
 ## 📊 Project Stats
 
-![GitHub stars](https://img.shields.io/github/stars/yourusername/talentscout-ai?style=social)
-![GitHub forks](https://img.shields.io/github/forks/yourusername/talentscout-ai?style=social)
-![GitHub watchers](https://img.shields.io/github/watchers/yourusername/talentscout-ai?style=social)
+![GitHub stars](https://img.shields.io/github/stars/PriyanshiiV/talentscout-ai?style=social)
+![GitHub forks](https://img.shields.io/github/forks/PriyanshiiV/talentscout-ai?style=social)
+![GitHub watchers](https://img.shields.io/github/watchers/PriyanshiiV/talentscout-ai?style=social)
 
 ---
 
